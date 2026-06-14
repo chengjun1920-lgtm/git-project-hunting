@@ -1,0 +1,4 @@
+interface:
+  display_name: "Git Project Hunting"
+  short_description: "Hunt verified Fable 5 web projects"
+  default_prompt: "Use $git-project-hunting to turn \"Fable 5 5个 web项目\" into verified c1..c5 project folders with screenshots."
